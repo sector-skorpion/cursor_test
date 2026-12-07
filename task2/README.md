@@ -2,12 +2,12 @@
 
 Python script that reads in-game purchase records from a CSV file, ranks games by how many purchases they generated, and shows each game's share of all purchases.
 
-This is a separate analysis from the weekly step-count script in this folder. Use the files with the `_purchases` postfix so the original step-count files stay unchanged.
+This folder is the purchase analysis (task 2). The weekly step-count script lives in `task1/`.
 
 ## Setup
 
 ```bash
-python -m pip install -r requirements_purchases.txt
+python -m pip install -r requirements.txt
 ```
 
 ## Input CSV
