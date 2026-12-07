@@ -1,0 +1,23 @@
+rank,game,unit_price,purchase_count,purchase_share_pct,revenue,revenue_share_pct,is_top_seller
+1,Neon Rift,4.99,210,16.8,1047.9,13.58,True
+2,Starlight Arena,9.99,170,13.6,1698.3,22.01,True
+3,Dungeon Forge,2.99,127,10.16,379.73,4.92,True
+4,Pixel Racers,1.99,117,9.36,232.83,3.02,True
+5,Ocean Kingdom,7.49,90,7.2,674.1,8.74,True
+6,Farm Valley,3.49,75,6.0,261.75,3.39,True
+7,Candy Siege,0.99,63,5.04,62.37,0.81,True
+8,Mech Titans,11.99,62,4.96,743.38,9.64,True
+9,Shadow Protocol,14.99,60,4.8,899.4,11.66,True
+10,Crystal Quest,5.99,47,3.76,281.53,3.65,True
+11,Zombie Metro,4.49,35,2.8,157.15,2.04,False
+12,Sky Pirates,6.49,31,2.48,201.19,2.61,False
+13,Elf Workshop,2.49,21,1.68,52.29,0.68,False
+14,Mystic Cards,1.49,21,1.68,31.29,0.41,False
+15,Galaxy Miners,12.99,20,1.6,259.8,3.37,False
+16,Turbo Drift,8.99,20,1.6,179.8,2.33,False
+17,Battle Royale X,9.49,19,1.52,180.31,2.34,False
+18,Pet Parade,0.99,16,1.28,15.84,0.21,False
+19,Puzzle Kingdom,2.99,15,1.2,44.85,0.58,False
+20,Castle Idle,3.99,12,0.96,47.88,0.62,False
+21,War of Clans,19.99,10,0.8,199.9,2.59,False
+22,Ninja Scrolls,6.99,9,0.72,62.91,0.82,False
